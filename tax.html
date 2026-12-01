@@ -1,0 +1,99 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>税后回传数据监控（2026-11-30）</title>
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#172033;--mut:#65738a;--line:#e2e8f0;--blue:#2563eb;--amber:#e08a1e;--pos:#dc2626;--neg:#059669;--shadow:0 1px 3px rgba(16,24,40,.06)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 18px 60px}
+header{background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff;border-radius:14px;padding:26px 28px;box-shadow:var(--shadow)}
+header h1{margin:0 0 6px;font-size:26px}header p{margin:0;opacity:.9;font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:18px 0;box-shadow:var(--shadow)}
+h2{font-size:19px;margin:0 0 14px;padding-left:10px;border-left:4px solid var(--blue)}
+h3{font-size:15px;margin:20px 0 8px;color:#334155}
+.kv{color:#475569;background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+.facts{margin:6px 0 0;padding-left:22px}.facts li{margin:5px 0}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid var(--line);padding:8px 10px;white-space:nowrap}
+th{background:#f1f5f9;color:#334155;font-weight:600}td.num{text-align:right;font-variant-numeric:tabular-nums}
+tbody tr:hover{background:#f8fafc}.scroll{overflow-x:auto}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.flat{color:var(--mut)}
+.note{font-size:12px;color:var(--mut);margin:8px 0 0}
+.legend{font-size:12px;color:var(--mut);margin:6px 0}.sw{display:inline-block;width:14px;height:3px;vertical-align:middle;margin:0 4px 0 12px}
+.s1{background:var(--amber)}.s2{background:var(--blue)}
+code{background:#f1f5f9;padding:1px 5px;border-radius:4px;font-size:12px}
+</style></head><body><div class="wrap">
+<header><h1>税后回传数据监控</h1><p>报告日期 2026-11-30 · 数据来自 NetShort 投放系统「区间消耗」· 金额按系统原值、零时区，未做币种换算</p></header>
+
+<section class="card">
+  <h2>TT-APP-税后回传实验（20261130）</h2>
+  <div class="kv"><b>现状：</b>新渠道新像素已配置；<b>卡点：</b>暂无。</div>
+  <h3>数据事实</h3>
+  <ul class="facts">
+    <li>新像素：NATTUAAACJ-(收费)-NS包TT-付费税后渠道（TikTok，业务类型=收费）</li>
+    <li>前一日（2026-11-30 完整日）税后消耗 <b>3,436.41</b>，D0 ROI <b>36.35%</b>，综合达标率 <b>81.73%</b></li>
+    <li>区间（11-24~12-01，含 12-01 不完整日）税后消耗 <b>36,398.23</b>，D0 ROI <b>36.28%</b>，综合达标率 <b>80.43%</b></li>
+    <li>近 7 日（11-24~11-30 完整日）税后消耗 <b>34,283.16</b>，D0 ROI <b>35.38%</b>，综合达标率 <b>78.30%</b></li>
+  </ul>
+  <h3>税后 vs 大盘对比</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>口径</th><th>税后消耗</th><th>大盘消耗</th><th>税后占比</th><th>税后 D0 ROI</th><th>大盘 D0 ROI</th><th>ROI 差</th><th>税后综合达标率</th><th>大盘综合达标率</th><th>达标率差</th></tr></thead>
+    <tbody>
+      <tr><td>区间（8 日）</td><td class="num">36,398.23</td><td class="num">666,233.46</td><td class="num">5.46%</td><td class="num">36.28%</td><td class="num">38.85%</td><td class="num"><span class="neg"><b>▼ -2.57pp</b></span></td><td class="num">80.43%</td><td class="num">89.63%</td><td class="num"><span class="neg"><b>▼ -9.20pp</b></span></td></tr>
+      <tr><td>前一日 11-30</td><td class="num">3,436.41</td><td class="num">75,354.78</td><td class="num">4.56%</td><td class="num">36.35%</td><td class="num">39.07%</td><td class="num"><span class="neg"><b>▼ -2.72pp</b></span></td><td class="num">81.73%</td><td class="num">90.40%</td><td class="num"><span class="neg"><b>▼ -8.67pp</b></span></td></tr>
+      <tr><td>近 7 日完整</td><td class="num">34,283.16</td><td class="num">599,963.16</td><td class="num">5.71%</td><td class="num">35.38%</td><td class="num">39.04%</td><td class="num"><span class="neg"><b>▼ -3.66pp</b></span></td><td class="num">78.30%</td><td class="num">90.04%</td><td class="num"><span class="neg"><b>▼ -11.74pp</b></span></td></tr>
+      <tr><td>前 7 日完整</td><td class="num">61,706.42</td><td class="num">750,441.53</td><td class="num">8.22%</td><td class="num">37.15%</td><td class="num">35.76%</td><td class="num"><span class="pos"><b>▲ +1.39pp</b></span></td><td class="num">81.40%</td><td class="num">82.65%</td><td class="num"><span class="neg"><b>▼ -1.25pp</b></span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">近 7 日税后 D0 ROI 35.38%，大盘 39.04%，差 -3.66pp；综合达标率差 -11.74pp。</p>
+  <h3>综合达标率逐日走势</h3>
+  <div class="legend"><span class="sw s1"></span>税后回传 <span class="sw s2"></span>大盘（不含税后渠道）</div>
+  <svg viewBox="0 0 1000 240" width="100%" style="max-width:100%"><line x1="54" y1="208.0" x2="982" y2="208.0" stroke="#e8edf5"/><text x="46" y="212.0" text-anchor="end" font-size="11" fill="#65738a">0%</text><line x1="54" y1="161.5" x2="982" y2="161.5" stroke="#e8edf5"/><text x="46" y="165.5" text-anchor="end" font-size="11" fill="#65738a">32%</text><line x1="54" y1="115.0" x2="982" y2="115.0" stroke="#e8edf5"/><text x="46" y="119.0" text-anchor="end" font-size="11" fill="#65738a">65%</text><line x1="54" y1="68.5" x2="982" y2="68.5" stroke="#e8edf5"/><text x="46" y="72.5" text-anchor="end" font-size="11" fill="#65738a">97%</text><line x1="54" y1="22.0" x2="982" y2="22.0" stroke="#e8edf5"/><text x="46" y="26.0" text-anchor="end" font-size="11" fill="#65738a">130%</text><path d="M54.0,85.0 L186.6,73.3 L319.1,79.6 L451.7,75.8 L584.3,81.0 L716.9,80.9 L849.4,78.5 L982.0,84.9" fill="none" stroke="#2563eb" stroke-width="2.4"/><path d="M54.0,87.2 L186.6,110.1 L319.1,100.6 L451.7,101.3 L584.3,77.4 L716.9,101.9 L849.4,90.9 L982.0,41.9" fill="none" stroke="#e08a1e" stroke-width="2.4"/><circle cx="54.0" cy="87.2" r="3.2" fill="#e08a1e"/><circle cx="186.6" cy="110.1" r="3.2" fill="#e08a1e"/><circle cx="319.1" cy="100.6" r="3.2" fill="#e08a1e"/><circle cx="451.7" cy="101.3" r="3.2" fill="#e08a1e"/><circle cx="584.3" cy="77.4" r="3.2" fill="#e08a1e"/><circle cx="716.9" cy="101.9" r="3.2" fill="#e08a1e"/><circle cx="849.4" cy="90.9" r="3.2" fill="#e08a1e"/><circle cx="982.0" cy="41.9" r="3.2" fill="#e08a1e"/><circle cx="54.0" cy="85.0" r="3.2" fill="#2563eb"/><circle cx="186.6" cy="73.3" r="3.2" fill="#2563eb"/><circle cx="319.1" cy="79.6" r="3.2" fill="#2563eb"/><circle cx="451.7" cy="75.8" r="3.2" fill="#2563eb"/><circle cx="584.3" cy="81.0" r="3.2" fill="#2563eb"/><circle cx="716.9" cy="80.9" r="3.2" fill="#2563eb"/><circle cx="849.4" cy="78.5" r="3.2" fill="#2563eb"/><circle cx="982.0" cy="84.9" r="3.2" fill="#2563eb"/><text x="54.0" y="230" text-anchor="middle" font-size="11" fill="#65738a">11-24</text><text x="186.6" y="230" text-anchor="middle" font-size="11" fill="#65738a">11-25</text><text x="319.1" y="230" text-anchor="middle" font-size="11" fill="#65738a">11-26</text><text x="451.7" y="230" text-anchor="middle" font-size="11" fill="#65738a">11-27</text><text x="584.3" y="230" text-anchor="middle" font-size="11" fill="#65738a">11-28</text><text x="716.9" y="230" text-anchor="middle" font-size="11" fill="#65738a">11-29</text><text x="849.4" y="230" text-anchor="middle" font-size="11" fill="#65738a">11-30</text><text x="982.0" y="230" text-anchor="middle" font-size="11" fill="#65738a">12-01</text></svg>
+  <h3>逐日明细</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>日期</th><th>税后消耗</th><th>税后综合达标率</th><th>税后 D0 ROI</th><th>大盘消耗</th><th>大盘综合达标率</th><th>大盘 D0 ROI</th></tr></thead>
+    <tbody><tr><td>2026-12-01</td><td class="num">2,115.07</td><td class="num">115.95%</td><td class="num">50.94%</td><td class="num">66,270.30</td><td class="num">85.98%</td><td class="num">37.13%</td></tr><tr><td>2026-11-30</td><td class="num">3,436.41</td><td class="num">81.73%</td><td class="num">36.35%</td><td class="num">75,354.78</td><td class="num">90.40%</td><td class="num">39.07%</td></tr><tr><td>2026-11-29</td><td class="num">4,916.87</td><td class="num">74.11%</td><td class="num">32.54%</td><td class="num">88,006.50</td><td class="num">88.76%</td><td class="num">38.24%</td></tr><tr><td>2026-11-28</td><td class="num">5,074.27</td><td class="num">91.21%</td><td class="num">40.43%</td><td class="num">96,410.04</td><td class="num">88.68%</td><td class="num">38.37%</td></tr><tr><td>2026-11-27</td><td class="num">3,597.51</td><td class="num">74.53%</td><td class="num">33.79%</td><td class="num">103,153.12</td><td class="num">92.28%</td><td class="num">39.79%</td></tr><tr><td>2026-11-26</td><td class="num">4,522.79</td><td class="num">74.96%</td><td class="num">33.84%</td><td class="num">106,436.65</td><td class="num">89.63%</td><td class="num">38.99%</td></tr><tr><td>2026-11-25</td><td class="num">6,549.09</td><td class="num">68.32%</td><td class="num">31.19%</td><td class="num">69,605.35</td><td class="num">94.06%</td><td class="num">41.07%</td></tr><tr><td>2026-11-24</td><td class="num">6,186.22</td><td class="num">84.34%</td><td class="num">39.42%</td><td class="num">60,996.72</td><td class="num">85.85%</td><td class="num">37.72%</td></tr></tbody>
+  </table></div>
+</section>
+<section class="card">
+  <h2>Meta-APP-税后回传实验（20261130）</h2>
+  <div class="kv"><b>现状：</b>新像素配置完成；<b>卡点：</b>暂无。</div>
+  <h3>数据事实</h3>
+  <ul class="facts">
+    <li>新像素：NAFBUAAACS-(收费)-NS包FB-付费税后渠道（Meta，业务类型=收费）</li>
+    <li>前一日（2026-11-30 完整日）税后消耗 <b>4,660.97</b>，D0 ROI <b>42.93%</b>，综合达标率 <b>95.28%</b></li>
+    <li>区间（11-24~12-01，含 12-01 不完整日）税后消耗 <b>115,824.85</b>，D0 ROI <b>36.85%</b>，综合达标率 <b>83.05%</b></li>
+    <li>近 7 日（11-24~11-30 完整日）税后消耗 <b>113,227.91</b>，D0 ROI <b>36.89%</b>，综合达标率 <b>83.15%</b></li>
+  </ul>
+  <h3>税后 vs 大盘对比</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>口径</th><th>税后消耗</th><th>大盘消耗</th><th>税后占比</th><th>税后 D0 ROI</th><th>大盘 D0 ROI</th><th>ROI 差</th><th>税后综合达标率</th><th>大盘综合达标率</th><th>达标率差</th></tr></thead>
+    <tbody>
+      <tr><td>区间（8 日）</td><td class="num">115,824.85</td><td class="num">6,294,129.78</td><td class="num">1.84%</td><td class="num">36.85%</td><td class="num">38.93%</td><td class="num"><span class="neg"><b>▼ -2.08pp</b></span></td><td class="num">83.05%</td><td class="num">87.75%</td><td class="num"><span class="neg"><b>▼ -4.70pp</b></span></td></tr>
+      <tr><td>前一日 11-30</td><td class="num">4,660.97</td><td class="num">691,279.66</td><td class="num">0.67%</td><td class="num">42.93%</td><td class="num">38.93%</td><td class="num"><span class="pos"><b>▲ +4.00pp</b></span></td><td class="num">95.28%</td><td class="num">88.10%</td><td class="num"><span class="pos"><b>▲ +7.18pp</b></span></td></tr>
+      <tr><td>近 7 日完整</td><td class="num">113,227.91</td><td class="num">5,809,264.19</td><td class="num">1.95%</td><td class="num">36.89%</td><td class="num">39.12%</td><td class="num"><span class="neg"><b>▼ -2.23pp</b></span></td><td class="num">83.15%</td><td class="num">88.18%</td><td class="num"><span class="neg"><b>▼ -5.03pp</b></span></td></tr>
+      <tr><td>前 7 日完整</td><td class="num">123,908.85</td><td class="num">6,788,238.99</td><td class="num">1.83%</td><td class="num">35.49%</td><td class="num">37.10%</td><td class="num"><span class="neg"><b>▼ -1.61pp</b></span></td><td class="num">79.94%</td><td class="num">83.63%</td><td class="num"><span class="neg"><b>▼ -3.69pp</b></span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">近 7 日税后 D0 ROI 36.89%，大盘 39.12%，差 -2.23pp；综合达标率差 -5.03pp。</p>
+  <h3>综合达标率逐日走势</h3>
+  <div class="legend"><span class="sw s1"></span>税后回传 <span class="sw s2"></span>大盘（不含税后渠道）</div>
+  <svg viewBox="0 0 1000 240" width="100%" style="max-width:100%"><line x1="54" y1="208.0" x2="982" y2="208.0" stroke="#e8edf5"/><text x="46" y="212.0" text-anchor="end" font-size="11" fill="#65738a">0%</text><line x1="54" y1="161.5" x2="982" y2="161.5" stroke="#e8edf5"/><text x="46" y="165.5" text-anchor="end" font-size="11" fill="#65738a">27%</text><line x1="54" y1="115.0" x2="982" y2="115.0" stroke="#e8edf5"/><text x="46" y="119.0" text-anchor="end" font-size="11" fill="#65738a">53%</text><line x1="54" y1="68.5" x2="982" y2="68.5" stroke="#e8edf5"/><text x="46" y="72.5" text-anchor="end" font-size="11" fill="#65738a">80%</text><line x1="54" y1="22.0" x2="982" y2="22.0" stroke="#e8edf5"/><text x="46" y="26.0" text-anchor="end" font-size="11" fill="#65738a">107%</text><path d="M54.0,52.7 L186.6,53.3 L319.1,55.1 L451.7,58.7 L584.3,54.0 L716.9,51.0 L849.4,54.4 L982.0,64.0" fill="none" stroke="#2563eb" stroke-width="2.4"/><path d="M54.0,70.0 L186.6,49.1 L319.1,67.7 L451.7,63.8 L584.3,71.2 L716.9,68.0 L849.4,41.9 L982.0,70.8" fill="none" stroke="#e08a1e" stroke-width="2.4"/><circle cx="54.0" cy="70.0" r="3.2" fill="#e08a1e"/><circle cx="186.6" cy="49.1" r="3.2" fill="#e08a1e"/><circle cx="319.1" cy="67.7" r="3.2" fill="#e08a1e"/><circle cx="451.7" cy="63.8" r="3.2" fill="#e08a1e"/><circle cx="584.3" cy="71.2" r="3.2" fill="#e08a1e"/><circle cx="716.9" cy="68.0" r="3.2" fill="#e08a1e"/><circle cx="849.4" cy="41.9" r="3.2" fill="#e08a1e"/><circle cx="982.0" cy="70.8" r="3.2" fill="#e08a1e"/><circle cx="54.0" cy="52.7" r="3.2" fill="#2563eb"/><circle cx="186.6" cy="53.3" r="3.2" fill="#2563eb"/><circle cx="319.1" cy="55.1" r="3.2" fill="#2563eb"/><circle cx="451.7" cy="58.7" r="3.2" fill="#2563eb"/><circle cx="584.3" cy="54.0" r="3.2" fill="#2563eb"/><circle cx="716.9" cy="51.0" r="3.2" fill="#2563eb"/><circle cx="849.4" cy="54.4" r="3.2" fill="#2563eb"/><circle cx="982.0" cy="64.0" r="3.2" fill="#2563eb"/><text x="54.0" y="230" text-anchor="middle" font-size="11" fill="#65738a">11-24</text><text x="186.6" y="230" text-anchor="middle" font-size="11" fill="#65738a">11-25</text><text x="319.1" y="230" text-anchor="middle" font-size="11" fill="#65738a">11-26</text><text x="451.7" y="230" text-anchor="middle" font-size="11" fill="#65738a">11-27</text><text x="584.3" y="230" text-anchor="middle" font-size="11" fill="#65738a">11-28</text><text x="716.9" y="230" text-anchor="middle" font-size="11" fill="#65738a">11-29</text><text x="849.4" y="230" text-anchor="middle" font-size="11" fill="#65738a">11-30</text><text x="982.0" y="230" text-anchor="middle" font-size="11" fill="#65738a">12-01</text></svg>
+  <h3>逐日明细</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>日期</th><th>税后消耗</th><th>税后综合达标率</th><th>税后 D0 ROI</th><th>大盘消耗</th><th>大盘综合达标率</th><th>大盘 D0 ROI</th></tr></thead>
+    <tbody><tr><td>2026-12-01</td><td class="num">2,596.94</td><td class="num">78.74%</td><td class="num">35.20%</td><td class="num">484,865.59</td><td class="num">82.61%</td><td class="num">36.66%</td></tr><tr><td>2026-11-30</td><td class="num">4,660.97</td><td class="num">95.28%</td><td class="num">42.93%</td><td class="num">691,279.66</td><td class="num">88.10%</td><td class="num">38.93%</td></tr><tr><td>2026-11-29</td><td class="num">10,217.74</td><td class="num">80.33%</td><td class="num">35.91%</td><td class="num">849,071.08</td><td class="num">90.06%</td><td class="num">39.89%</td></tr><tr><td>2026-11-28</td><td class="num">16,114.76</td><td class="num">78.48%</td><td class="num">35.30%</td><td class="num">943,272.46</td><td class="num">88.36%</td><td class="num">39.23%</td></tr><tr><td>2026-11-27</td><td class="num">20,644.25</td><td class="num">82.75%</td><td class="num">36.73%</td><td class="num">951,387.23</td><td class="num">85.66%</td><td class="num">38.08%</td></tr><tr><td>2026-11-26</td><td class="num">34,915.62</td><td class="num">80.48%</td><td class="num">35.74%</td><td class="num">901,464.37</td><td class="num">87.73%</td><td class="num">39.04%</td></tr><tr><td>2026-11-25</td><td class="num">21,448.79</td><td class="num">91.14%</td><td class="num">39.96%</td><td class="num">789,617.80</td><td class="num">88.76%</td><td class="num">39.37%</td></tr><tr><td>2026-11-24</td><td class="num">5,225.78</td><td class="num">79.15%</td><td class="num">34.02%</td><td class="num">683,171.59</td><td class="num">89.11%</td><td class="num">39.45%</td></tr></tbody>
+  </table></div>
+</section>
+<section class="card">
+<h2>筛选口径</h2>
+<table><tbody>
+<tr><th>投放链路</th><td>直投 + W2A + 无落地页W2A（linkTypes=1,2,3）</td></tr>
+<tr><th>业务类型</th><td>收费（businessType=1）</td></tr>
+<tr><th>媒体</th><td>TikTok（mediaList=2） / Meta（mediaList=1）</td></tr>
+<tr><th>税后口径</th><td>包含渠道 = <code>NATTUAAACJ</code> / <code>NAFBUAAACS</code>（channelNoFilterType=1）</td></tr>
+<tr><th>大盘口径</th><td>不包含对应税后渠道（channelNoFilterType=2），其余筛选完全一致</td></tr>
+<tr><th>日期区间</th><td>11-24 ~ 12-01（含 12-01 不完整日）；前一日完整日 = 11-30；近 7 日 = 11-24 ~ 11-30；前 7 日 = 11-17 ~ 11-23</td></tr>
+<tr><th>指标定义</th><td>D0 ROI = D0 归因收入 ÷ 消耗；综合达标率取系统原值；占比与差额为算术计算</td></tr>
+</tbody></table>
+<p class="note">数据抓取时间：2026-12-01 21:45；系统数值随回传持续更新，与早前截图可能有小幅差异。</p>
+</section>
+</div></body></html>

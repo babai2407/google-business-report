@@ -10,6 +10,8 @@
 | `verification.html` | 纯数据校验版：25 项指标、7 日逐日明细、算术对比、极值、收入结构、CSV 导出 |
 | `report.md` | 主看板 Markdown 简报版 |
 | `verification.md` | 数据校验版 Markdown |
+| `tax.html` | 任务二「税后回传数据监控」看板：TT/Meta 税后渠道 vs 大盘对比 |
+| `tax.md` | 任务二看板 Markdown 正文 |
 | `.nojekyll` | 禁用 Jekyll 处理，确保 Pages 原样发布 |
 
 数据截止 2026-11-28 完整日，报告日期 2026-11-29。
@@ -38,3 +40,10 @@
 - 近30天三张折线图按 H5 / ios直投切换，一图一列。
 - 结构变化按 H5业务 / NS-app-IAP业务 / NS-app-IAA业务 三类拆分（businessType 收费/免费），与 ios直投渠道号口径不同，不可混用。
 - 页面只展示系统返回数据及其直接计算的均值、差值、极值与占比，不含任何判断或建议。
+
+## 任务二：税后回传数据监控
+
+- 在线看板：[tax.html](tax.html)（免登录，随每日 19:35 定时任务更新）
+- 筛选口径：链路 = 直投 + W2A + 无落地页W2A；业务类型 = 收费；TikTok 税后渠道 `NATTUAAACJ` / Meta 税后渠道 `NAFBUAAACS`（包含渠道）对比大盘（不包含渠道）。
+- 内容：TT / Meta 两组税后 vs 大盘在完整日、近 7 日、前 7 日的消耗、D0 ROI、综合达标率与差值，附综合达标率逐日走势和逐日明细。
+- 与任务一（Google / H5 / ios直投）口径不同，不可混用。
